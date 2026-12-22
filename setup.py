@@ -34,7 +34,7 @@ setup(
         "clean-fid",
         "peft==0.11.1",
         "dominate",
-        "gradio==3.43.1",
+        "gradio==6.16.0",
         "transformers==4.43.3",
         "accelerate==0.30.0",
         "datasets==2.20.0",
