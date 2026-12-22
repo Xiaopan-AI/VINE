@@ -37,7 +37,7 @@ setup(
         "gradio==3.43.1",
         "transformers==4.43.3",
         "accelerate==0.30.0",
-        "datasets==2.20.0",
+        "datasets==5.0.1",
         "pilgram",
         "kornia",
         "wandb",
