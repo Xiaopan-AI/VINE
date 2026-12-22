@@ -27,7 +27,7 @@ setup(
         "torchvision==0.15.2",
         "tqdm>=4.65.0",
         "triton==2.0.0",
-        "urllib3==1.26.19",
+        "urllib3==2.8.0",
         "xformers==0.0.20",
         "streamlit-keyup==0.2.0",
         "lpips",
