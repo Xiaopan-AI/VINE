@@ -17,7 +17,7 @@ setup(
         "numpy==1.26.4",
         "open-clip-torch==2.26.1",
         "opencv-python==4.6.0.66",
-        "pillow==10.4.0",
+        "pillow==12.3.0",
         "scipy==1.11.1",
         "timm>=0.9.2",
         "tokenizers==0.19.1",
